@@ -1,0 +1,17 @@
+{
+  "name": "student-registry-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Express + SQLite REST API for Student Registration & Management App",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node --no-warnings src/index.js",
+    "dev": "node --no-warnings --watch src/index.js",
+    "test": "node --no-warnings --test tests/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "student-registration-management-app": "file:.."
+  }
+}
